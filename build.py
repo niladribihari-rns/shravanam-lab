@@ -73,7 +73,7 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--all',action='store_true');ap.add_argument('--output',type=pathlib.Path,default=P);arg=ap.parse_args();out=arg.output.resolve();out.mkdir(parents=True,exist_ok=True)
     lessons=json.loads((P/'lessons.json').read_text());palettes=json.loads((P/'palettes.json').read_text())['palettes'];assert {p['id'] for p in palettes}==set(range(1,109))
     if out!=P:
-        for file in ('styles.css','app.js','lessons.json','palettes.json'):shutil.copy2(P/file,out/file)
+        for file in ('styles.css','app.js','lessons.json','palettes.json','awards.js','awards.css','qr-local.js','QR-LICENSE.txt','completion.html'):shutil.copy2(P/file,out/file)
     for l in lessons:
         for k,localized in LANG.items():
             for p in palettes if arg.all else [x for x in palettes if x['id']==41]:

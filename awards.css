@@ -1,0 +1,11 @@
+.award-panel{border-left:5px solid var(--bright)}.award-status{font-weight:700;color:var(--accent)}
+.award-form{display:grid;gap:12px;max-width:800px;margin:16px 0}.award-form[hidden],.award-artifacts[hidden]{display:none!important}
+.award-form>label:first-child{font-weight:750}.award-form>input,.award-link{width:100%;padding:11px;border:1px solid var(--border);border-radius:11px;background:var(--paper);color:var(--ink)}
+.award-check{display:flex;align-items:flex-start;gap:12px;line-height:1.5}.award-check input{flex:0 0 auto;width:22px;height:22px;accent-color:var(--accent);margin:3px 0}
+.award-ip-box{padding:16px;border:1px solid var(--border);border-radius:14px;background:var(--soft)}.award-ip-box summary{cursor:pointer;font-weight:700;color:var(--ink)}.award-ip-box output{display:block;overflow-wrap:anywhere}
+.award-previews{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:start;gap:20px}.award-previews canvas{width:100%;height:auto;display:block;border:1px solid var(--border);border-radius:12px}
+.award-previews h4{margin:0 0 10px;color:var(--ink)}.award-result{display:block;color:var(--accent);font-weight:650;overflow-wrap:anywhere;margin:10px 0}.award-actions{margin-top:14px}
+.award-toast{position:fixed;z-index:10000;bottom:24px;left:50%;transform:translateX(-50%);background:#a3184a;color:white;font-weight:750;padding:14px 23px;border-radius:40px;box-shadow:0 6px 30px #0003;max-width:90vw;text-align:center;pointer-events:none}
+.award-confetti{position:fixed;inset:0;overflow:hidden;z-index:9999;pointer-events:none}.award-confetti i{position:absolute;left:var(--x);top:-18px;width:10px;height:15px;background:var(--color);border-radius:2px;animation:award-fall 1.8s cubic-bezier(.2,.7,.4,1) var(--delay) both}
+@keyframes award-fall{from{transform:translate3d(0,0,0) rotate(0);opacity:1}to{transform:translate3d(var(--dx),105vh,0) rotate(var(--angle));opacity:0}}
+@media(max-width:750px){.award-previews{grid-template-columns:1fr}.award-previews>div:nth-child(2){max-width:420px}.award-actions button{width:100%}}@media(prefers-reduced-motion:reduce){.award-confetti{display:none}}
