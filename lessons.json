@@ -568,7 +568,8 @@
           "hi": "सामर्थ्य के अनुसार योगदान चुनें और सीमाएँ बताएँ। जिम्मेदारी में परिवार, स्वयं और समुदाय की देखभाल शामिल है।"
         }
       }
-    ]
+    ],
+    "collection": "kathasindhu"
   },
   {
     "id": "ks-1736",
@@ -1134,6 +1135,616 @@
           "en": "Ask participants what helps, adjust duration and timing, and value sincere learning over prestige. Do the work without equating results with self-worth.",
           "or": "ଅଂଶଗ୍ରହଣକାରୀଙ୍କ ମତ ନେଇ ସମୟ ଓ ଅବଧି ବଦଳାନ୍ତୁ; ପ୍ରତିଷ୍ଠାଠାରୁ ଶିକ୍ଷାକୁ ବଡ଼ ମାନନ୍ତୁ। ଫଳକୁ ଆତ୍ମମୂଲ୍ୟ ସହ ଯୋଡ଼ନ୍ତୁ ନାହିଁ।",
           "hi": "प्रतिभागियों की राय लेकर समय व अवधि बदलें; प्रतिष्ठा से अधिक सीख को महत्व दें। परिणाम को आत्म-मूल्य न बनाएँ।"
+        }
+      }
+    ],
+    "collection": "kathasindhu"
+  },
+  {
+    "id": "pv-660219bg-new-york",
+    "slug": "1966-02-19-bg-introduction-new-york",
+    "collection": "prabhupada-nectar",
+    "category": "BG Introduction",
+    "date": "1966-02-19",
+    "place": "New York",
+    "speaker": "Śrīla Prabhupāda",
+    "originalTitle": "Bhagavad-gītā Introduction [Gītopaniṣad]",
+    "source": "https://prabhupadavani.org/transcriptions/660219bg-new-york/",
+    "scripture": "https://vedabase.io/en/library/bg/introduction/",
+    "crossRefs": [
+      "4.2",
+      "4.3",
+      "10.14",
+      "8.7",
+      "8.8",
+      "15.7",
+      "18.66"
+    ],
+    "title": {
+      "en": "Introduction to the Bhagavad-gītā",
+      "or": "ଭଗବଦ୍‌ଗୀତାର ପରିଚୟ",
+      "hi": "भगवद्गीता का परिचय"
+    },
+    "subtitle": {
+      "en": "Hear with humility, understand the five subjects, and transform daily service into remembrance.",
+      "or": "ନମ୍ରତାରେ ଶୁଣନ୍ତୁ, ପାଞ୍ଚଟି ବିଷୟ ବୁଝନ୍ତୁ ଓ ଦୈନନ୍ଦିନ ସେବାକୁ ସ୍ମରଣ ସହ ଯୋଡ଼ନ୍ତୁ।",
+      "hi": "विनम्रता से सुनें, पाँच विषय समझें और दैनिक सेवा को स्मरण से जोड़ें।"
+    },
+    "sourceMethod": {
+      "en": "Based on the complete Prabhupada Vani transcription. Recording date and place are stated there; audio duration and timestamps are not verified. Topic links open the original transcript and recording.",
+      "or": "ପ୍ରଭୁପାଦ ବାଣୀର ସମ୍ପୂର୍ଣ୍ଣ ଲିଖିତ ବକ୍ତବ୍ୟ ଆଧାରିତ। ଉତ୍ସରେ ତାରିଖ ଓ ସ୍ଥାନ ଅଛି; ଅଡିଓର ଅବଧି ଓ ସମୟଚିହ୍ନ ଯାଞ୍ଚ ହୋଇନାହିଁ। ବିଷୟ ଲିଙ୍କ ମୂଳ ବକ୍ତବ୍ୟ ଓ ରେକର୍ଡିଂ ଖୋଲେ।",
+      "hi": "प्रभुपाद वाणी के पूरे लिखित प्रवचन पर आधारित। स्रोत में तिथि और स्थान दिए हैं; ऑडियो की अवधि और समय-चिह्न सत्यापित नहीं हैं। विषय लिंक मूल प्रतिलेख और रिकॉर्डिंग खोलते हैं।"
+    },
+    "summary": {
+      "en": "Śrīla Prabhupāda introduces the Gītā as a guide to receiving spiritual wisdom through a trustworthy succession of teachers. Arjuna’s friendship and devotion exemplify a receptive learner. The lecture organizes the Gītā around the Supreme, the individual soul, nature, time and action. Within its Vaiṣṇava theology, the first four endure while the consequences of action can change; temporary material existence is not simply unreal.\n\nHe connects liberation with recovering spiritual identity and changing the purpose of ordinary work. Service is understood as the enduring function of the living being. He describes devotion and the spiritual abode as the goal of spiritual life. Remembering Krishna is cultivated through regular hearing, chanting, reflection and faithful practice, alongside responsibilities rather than by abandoning them. The lecture concludes by inviting sincere, sustained engagement with the Gītā. The life exercises below are contemporary learning adaptations, not promises of medical or material outcomes.",
+      "or": "ଶ୍ରୀଲ ପ୍ରଭୁପାଦ ଗୀତାକୁ ବିଶ୍ୱସନୀୟ ଗୁରୁପରମ୍ପରା ମାଧ୍ୟମରେ ଆଧ୍ୟାତ୍ମିକ ଜ୍ଞାନ ଗ୍ରହଣର ମାର୍ଗଦର୍ଶିକା ଭାବରେ ପରିଚୟ କରାଇଛନ୍ତି। ଅର୍ଜୁନଙ୍କ ମିତ୍ରତା ଓ ଭକ୍ତି ଗ୍ରହଣଶୀଳ ଶିକ୍ଷାର୍ଥୀର ଉଦାହରଣ। ଗୀତାର ପାଞ୍ଚଟି ମୁଖ୍ୟ ବିଷୟ ହେଲା ଈଶ୍ୱର, ଜୀବ, ପ୍ରକୃତି, କାଳ ଓ କର୍ମ। ବୈଷ୍ଣବ ଦର୍ଶନ ଅନୁସାରେ ପ୍ରଥମ ଚାରିଟି ନିତ୍ୟ, କିନ୍ତୁ କର୍ମର ଫଳ ବଦଳିପାରେ; ଅସ୍ଥାୟୀ ଜଗତକୁ କେବଳ ମିଥ୍ୟା କୁହାଯାଏ ନାହିଁ।\n\nସେ ମୁକ୍ତିକୁ ଆଧ୍ୟାତ୍ମିକ ପରିଚୟର ପୁନରୁଦ୍ଧାର ଓ ସାଧାରଣ କର୍ମର ଉଦ୍ଦେଶ୍ୟ ପରିବର୍ତ୍ତନ ସହ ଯୋଡ଼ିଛନ୍ତି। ସେବା ଜୀବର ନିତ୍ୟ କାର୍ଯ୍ୟ ଭାବେ ବର୍ଣ୍ଣିତ। ଭକ୍ତି ଓ ଆଧ୍ୟାତ୍ମିକ ଧାମକୁ ଜୀବନର ଲକ୍ଷ୍ୟ କହିଛନ୍ତି। ନିୟମିତ ଶ୍ରବଣ, କୀର୍ତ୍ତନ, ଚିନ୍ତନ ଓ ଅଭ୍ୟାସ ଦ୍ୱାରା କୃଷ୍ଣ ସ୍ମରଣ ବଢ଼େ; କର୍ତ୍ତବ୍ୟ ତ୍ୟାଗ କରିବା ଆବଶ୍ୟକ ନୁହେଁ। ଶେଷରେ ନିଷ୍ଠା ସହ ଗୀତା ଶ୍ରବଣ ଓ ଅଧ୍ୟୟନ ପାଇଁ ପ୍ରେରଣା ଦେଇଛନ୍ତି। ନିମ୍ନ ଅଭ୍ୟାସଗୁଡ଼ିକ ଆଧୁନିକ ଜୀବନ ପାଇଁ ଶିକ୍ଷାମୂଳକ ରୂପାନ୍ତର; ଚିକିତ୍ସା ବା ଭୌତିକ ଫଳର ନିଶ୍ଚୟତା ନୁହେଁ।",
+      "hi": "श्रील प्रभुपाद गीता का परिचय विश्वसनीय गुरु-परम्परा से आध्यात्मिक ज्ञान ग्रहण करने की मार्गदर्शिका के रूप में देते हैं। अर्जुन की मित्रता और भक्ति ग्रहणशील विद्यार्थी के उदाहरण हैं। गीता के पाँच मुख्य विषय ईश्वर, जीव, प्रकृति, काल और कर्म हैं। वैष्णव दर्शन में पहले चार नित्य हैं, जबकि कर्मफल बदल सकते हैं; अस्थायी भौतिक जगत को केवल मिथ्या नहीं माना जाता।\n\nवे मुक्ति को आध्यात्मिक पहचान की पुनर्प्राप्ति और सामान्य कर्म के उद्देश्य में परिवर्तन से जोड़ते हैं। सेवा को जीव का नित्य कार्य बताते हैं। भक्ति और आध्यात्मिक धाम को जीवन का लक्ष्य बताते हुए वे नियमित श्रवण, कीर्तन, चिंतन और अभ्यास के माध्यम से कृष्ण-स्मरण विकसित करने पर बल देते हैं—दायित्व छोड़कर नहीं, उनके साथ। अंत में गीता का निष्ठापूर्वक सतत अध्ययन करने की प्रेरणा देते हैं। नीचे के अभ्यास आज के जीवन के लिए शैक्षिक रूपांतरण हैं, चिकित्सकीय या भौतिक परिणामों के वादे नहीं।"
+    },
+    "questions": [
+      {
+        "prompt": {
+          "en": "Why does the lecture emphasize learning from the speaker’s intended teaching rather than imposing our own opinion?",
+          "or": "ନିଜ ମତ ଥୋପିବା ପରିବର୍ତ୍ତେ ବକ୍ତାଙ୍କ ମୂଳ ଶିକ୍ଷା ବୁଝିବାକୁ କାହିଁକି ଗୁରୁତ୍ୱ ଦିଆଯାଇଛି?",
+          "hi": "अपने मत को थोपने के बजाय वक्ता की मूल शिक्षा समझने पर क्यों बल दिया गया है?"
+        },
+        "answer": {
+          "en": "It encourages careful reception through an authentic teaching lineage, as Arjuna received Krishna’s instruction with trust.",
+          "or": "ଅର୍ଜୁନ ଯେପରି ବିଶ୍ୱାସ ସହ କୃଷ୍ଣଙ୍କ ଉପଦେଶ ଗ୍ରହଣ କଲେ, ସେପରି ପ୍ରାମାଣିକ ଗୁରୁପରମ୍ପରା ମାଧ୍ୟମରେ ମନୋଯୋଗରେ ଶିଖିବାକୁ କୁହାଯାଇଛି।",
+          "hi": "जैसे अर्जुन ने कृष्ण का उपदेश विश्वासपूर्वक ग्रहण किया, वैसे ही प्रामाणिक गुरु-परम्परा से ध्यानपूर्वक सीखने को कहा गया है।"
+        },
+        "topic": {
+          "en": "Opening · BG 4.2–3",
+          "or": "ପ୍ରାରମ୍ଭ · ଗୀତା ୪.୨–୩",
+          "hi": "प्रारम्भ · गीता ४.२–३"
+        }
+      },
+      {
+        "prompt": {
+          "en": "What are the five subjects, and which is described as changeable?",
+          "or": "ପାଞ୍ଚଟି ବିଷୟ କ’ଣ ଓ କେଉଁଟି ପରିବର୍ତ୍ତନଶୀଳ ବୋଲି କୁହାଯାଇଛି?",
+          "hi": "पाँच विषय कौन-से हैं और किसे परिवर्तनशील बताया गया है?"
+        },
+        "answer": {
+          "en": "Ishvara, jiva, prakriti, kala and karma; the effects of karma need not remain fixed forever.",
+          "or": "ଈଶ୍ୱର, ଜୀବ, ପ୍ରକୃତି, କାଳ ଓ କର୍ମ; କର୍ମଫଳ ସବୁବେଳେ ସମାନ ରହିବା ଆବଶ୍ୟକ ନୁହେଁ।",
+          "hi": "ईश्वर, जीव, प्रकृति, काल और कर्म; कर्मफल सदैव अपरिवर्तित रहना आवश्यक नहीं।"
+        },
+        "topic": {
+          "en": "Five subjects",
+          "or": "ପାଞ୍ଚ ବିଷୟ",
+          "hi": "पाँच विषय"
+        }
+      },
+      {
+        "prompt": {
+          "en": "How does the lecture distinguish the conscious individual from the Supreme?",
+          "or": "ବକ୍ତୃତାରେ ଚେତନ ଜୀବ ଓ ପରମେଶ୍ୱରଙ୍କ ମଧ୍ୟରେ କିପରି ପାର୍ଥକ୍ୟ କରାଯାଇଛି?",
+          "hi": "प्रवचन में चेतन जीव और परमेश्वर में क्या अंतर बताया गया है?"
+        },
+        "answer": {
+          "en": "In the devotional account, an individual has limited consciousness, whereas the Supreme is conscious of all; the soul is related to but not equal in power to the Supreme.",
+          "or": "ଭକ୍ତି ଦର୍ଶନରେ ଜୀବର ଚେତନା ସୀମିତ, ପରମେଶ୍ୱର ସର୍ବଜ୍ଞ; ଜୀବ ତାଙ୍କ ସହ ସମ୍ବନ୍ଧିତ କିନ୍ତୁ ଶକ୍ତିରେ ସମାନ ନୁହେଁ।",
+          "hi": "भक्ति-दर्शन में जीव की चेतना सीमित है, परमेश्वर सर्वज्ञ हैं; जीव उनसे संबंधित है, शक्ति में उनके समान नहीं।"
+        },
+        "topic": {
+          "en": "Consciousness · BG 15.7",
+          "or": "ଚେତନା · ଗୀତା ୧୫.୭",
+          "hi": "चेतना · गीता १५.७"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Why does Prabhupāda describe service as an enduring function rather than a mere identity label?",
+          "or": "ପ୍ରଭୁପାଦ ସେବାକୁ କେବଳ ପରିଚୟ ନୁହେଁ, ନିତ୍ୟ କାର୍ଯ୍ୟ କାହିଁକି କହିଛନ୍ତି?",
+          "hi": "प्रभुपाद सेवा को केवल पहचान नहीं, नित्य कार्य क्यों बताते हैं?"
+        },
+        "answer": {
+          "en": "Roles and affiliations may change, but the tendency to serve persists. He directs that capacity toward loving service to Krishna.",
+          "or": "ଭୂମିକା ଓ ପରିଚୟ ବଦଳିପାରେ, କିନ୍ତୁ ସେବା ପ୍ରବୃତ୍ତି ରହେ। ସେ ଏହି ପ୍ରବୃତ୍ତିକୁ କୃଷ୍ଣଙ୍କ ପ୍ରେମମୟ ସେବା ଦିଗରେ ଯୋଡ଼ିଛନ୍ତି।",
+          "hi": "भूमिकाएँ और पहचान बदल सकती हैं, पर सेवा की प्रवृत्ति रहती है। वे इसे कृष्ण की प्रेममयी सेवा की ओर मोड़ते हैं।"
+        },
+        "topic": {
+          "en": "Sanātana-dharma and service",
+          "or": "ସନାତନ ଧର୍ମ ଓ ସେବା",
+          "hi": "सनातन धर्म और सेवा"
+        }
+      },
+      {
+        "prompt": {
+          "en": "What is the relationship between remembrance and ordinary responsibilities in BG 8.7?",
+          "or": "ଗୀତା ୮.୭ ଅନୁସାରେ ସ୍ମରଣ ଓ ଦୈନନ୍ଦିନ କର୍ତ୍ତବ୍ୟର ସମ୍ପର୍କ କ’ଣ?",
+          "hi": "गीता ८.७ में स्मरण और सामान्य जिम्मेदारियों का क्या संबंध है?"
+        },
+        "answer": {
+          "en": "The lecture encourages bringing remembrance into one’s duties, not leaving necessary work. Practice gradually shapes attention and intention.",
+          "or": "ଆବଶ୍ୟକ କର୍ମ ଛାଡ଼ିବା ନୁହେଁ, କର୍ତ୍ତବ୍ୟ ସହ ସ୍ମରଣକୁ ଯୋଡ଼ିବାକୁ କୁହାଯାଇଛି। ଅଭ୍ୟାସ ଧୀରେ ଧୀରେ ଧ୍ୟାନ ଓ ଉଦ୍ଦେଶ୍ୟକୁ ଗଢ଼େ।",
+          "hi": "आवश्यक कर्म छोड़ने के बजाय कर्तव्य में स्मरण जोड़ने को कहा गया है। अभ्यास धीरे-धीरे ध्यान और उद्देश्य को आकार देता है।"
+        },
+        "topic": {
+          "en": "Remembrance · BG 8.7–8",
+          "or": "ସ୍ମରଣ · ଗୀତା ୮.୭–୮",
+          "hi": "स्मरण · गीता ८.७–८"
+        }
+      },
+      {
+        "prompt": {
+          "en": "How can a restless mind begin the practice of devotional hearing?",
+          "or": "ଚଞ୍ଚଳ ମନ ଥିଲେ ଭକ୍ତିମୟ ଶ୍ରବଣ କିପରି ଆରମ୍ଭ କରିପାରିବା?",
+          "hi": "चंचल मन से भक्ति-श्रवण की शुरुआत कैसे करें?"
+        },
+        "answer": {
+          "en": "Begin with attentive listening and return gently to the divine name or teaching when distracted. Repeat regularly and seek experienced guidance.",
+          "or": "ମନୋଯୋଗ ସହ ଶୁଣନ୍ତୁ; ମନ ଅନ୍ୟତ୍ର ଗଲେ ନାମ ବା ଶିକ୍ଷା ପ୍ରତି ଧୀରେ ଫେରାନ୍ତୁ। ନିୟମିତ ଅଭ୍ୟାସ କରନ୍ତୁ ଓ ଅନୁଭବୀଙ୍କ ମାର୍ଗଦର୍ଶନ ନିଅନ୍ତୁ।",
+          "hi": "ध्यानपूर्वक सुनें; मन भटके तो उसे धीरे से नाम या शिक्षा पर लौटाएँ। नियमित अभ्यास करें और अनुभवी मार्गदर्शक की सहायता लें।"
+        },
+        "topic": {
+          "en": "Hearing and practice",
+          "or": "ଶ୍ରବଣ ଓ ଅଭ୍ୟାସ",
+          "hi": "श्रवण और अभ्यास"
+        }
+      }
+    ],
+    "blanks": [
+      {
+        "prompt": {
+          "en": "The succession of teachers is called ____.",
+          "or": "ଗୁରୁଙ୍କ ଶୃଙ୍ଖଳାକୁ ____ କୁହାଯାଏ।",
+          "hi": "गुरुओं की शृंखला को ____ कहते हैं।"
+        },
+        "answer": {
+          "en": "parampara",
+          "or": "ପରମ୍ପରା",
+          "hi": "परम्परा"
+        },
+        "accepted": [
+          "parampara",
+          "ପରମ୍ପରା",
+          "परम्परा",
+          "paramparā",
+          "parampara",
+          "परंपरा"
+        ]
+      },
+      {
+        "prompt": {
+          "en": "Of the five subjects, ____ refers to time.",
+          "or": "ପାଞ୍ଚ ବିଷୟ ମଧ୍ୟରୁ ____ ଅର୍ଥ ସମୟ।",
+          "hi": "पाँच विषयों में ____ समय को कहते हैं।"
+        },
+        "answer": {
+          "en": "kala",
+          "or": "କାଳ",
+          "hi": "काल"
+        },
+        "accepted": [
+          "kala",
+          "କାଳ",
+          "काल",
+          "kāla",
+          "time",
+          "ସମୟ",
+          "समय"
+        ]
+      },
+      {
+        "prompt": {
+          "en": "Service offered with devotion is described as ____.",
+          "or": "ଭକ୍ତିଭାବରେ ସେବାକୁ ____ କୁହାଯାଏ।",
+          "hi": "भक्तिभाव से की गई सेवा को ____ कहते हैं।"
+        },
+        "answer": {
+          "en": "bhakti",
+          "or": "ଭକ୍ତି",
+          "hi": "भक्ति"
+        },
+        "accepted": [
+          "bhakti",
+          "ଭକ୍ତି",
+          "भक्ति",
+          "devotion"
+        ]
+      },
+      {
+        "prompt": {
+          "en": "Practising remembrance alongside one’s ____ is encouraged.",
+          "or": "ନିଜ ____ ସହ ସ୍ମରଣ ଅଭ୍ୟାସ କରିବାକୁ କୁହାଯାଇଛି।",
+          "hi": "अपने ____ के साथ स्मरण का अभ्यास करने को कहा गया है।"
+        },
+        "answer": {
+          "en": "duties",
+          "or": "କର୍ତ୍ତବ୍ୟ",
+          "hi": "कर्तव्य"
+        },
+        "accepted": [
+          "duties",
+          "କର୍ତ୍ତବ୍ୟ",
+          "कर्तव्य",
+          "duty",
+          "responsibilities",
+          "work",
+          "କର୍ମ",
+          "कर्म"
+        ]
+      }
+    ],
+    "matching": [
+      {
+        "left": {
+          "en": "Ishvara",
+          "or": "ଈଶ୍ୱର",
+          "hi": "ईश्वर"
+        },
+        "right": {
+          "en": "Supreme controller",
+          "or": "ପରମ ନିୟନ୍ତା",
+          "hi": "परम नियंता"
+        }
+      },
+      {
+        "left": {
+          "en": "Jiva",
+          "or": "ଜୀବ",
+          "hi": "जीव"
+        },
+        "right": {
+          "en": "Individual living being",
+          "or": "ବ୍ୟକ୍ତିଗତ ଜୀବ",
+          "hi": "व्यक्तिगत जीव"
+        }
+      },
+      {
+        "left": {
+          "en": "Prakriti",
+          "or": "ପ୍ରକୃତି",
+          "hi": "प्रकृति"
+        },
+        "right": {
+          "en": "Nature",
+          "or": "ପ୍ରକୃତି ବା ଜଗତ",
+          "hi": "प्राकृतिक जगत"
+        }
+      },
+      {
+        "left": {
+          "en": "Kala",
+          "or": "କାଳ",
+          "hi": "काल"
+        },
+        "right": {
+          "en": "Time",
+          "or": "ସମୟ",
+          "hi": "समय"
+        }
+      },
+      {
+        "left": {
+          "en": "Karma",
+          "or": "କର୍ମ",
+          "hi": "कर्म"
+        },
+        "right": {
+          "en": "Action and its consequences",
+          "or": "କର୍ମ ଓ ତାହାର ଫଳ",
+          "hi": "कर्म और उसका फल"
+        }
+      }
+    ],
+    "oneword": [
+      {
+        "prompt": {
+          "en": "Who receives Krishna’s teaching?",
+          "or": "କୃଷ୍ଣଙ୍କ ଉପଦେଶ କିଏ ଗ୍ରହଣ କରନ୍ତି?",
+          "hi": "कृष्ण का उपदेश कौन ग्रहण करते हैं?"
+        },
+        "answer": {
+          "en": "Arjuna",
+          "or": "ଅର୍ଜୁନ",
+          "hi": "अर्जुन"
+        },
+        "accepted": [
+          "Arjuna",
+          "ଅର୍ଜୁନ",
+          "अर्जुन",
+          "arjun"
+        ]
+      },
+      {
+        "prompt": {
+          "en": "What is the Sanskrit term for the conscious living entity?",
+          "or": "ଚେତନ ଜୀବ ପାଇଁ ସଂସ୍କୃତ ଶବ୍ଦ କ’ଣ?",
+          "hi": "चेतन प्राणी के लिए संस्कृत शब्द क्या है?"
+        },
+        "answer": {
+          "en": "jiva",
+          "or": "ଜୀବ",
+          "hi": "जीव"
+        },
+        "accepted": [
+          "jiva",
+          "ଜୀବ",
+          "जीव",
+          "jīva"
+        ]
+      },
+      {
+        "prompt": {
+          "en": "What is the devotional practice of hearing called?",
+          "or": "ଭକ୍ତିମୟ ଶୁଣିବାକୁ କ’ଣ କୁହାଯାଏ?",
+          "hi": "भक्तिपूर्वक सुनने के अभ्यास को क्या कहते हैं?"
+        },
+        "answer": {
+          "en": "shravanam",
+          "or": "ଶ୍ରବଣ",
+          "hi": "श्रवण"
+        },
+        "accepted": [
+          "shravanam",
+          "ଶ୍ରବଣ",
+          "श्रवण",
+          "sravanam",
+          "śravaṇam",
+          "ଶ୍ରବଣମ୍",
+          "श्रवणम्"
+        ]
+      },
+      {
+        "prompt": {
+          "en": "What means liberation?",
+          "or": "ମୁକ୍ତ ଅବସ୍ଥାକୁ କ’ଣ କୁହାଯାଏ?",
+          "hi": "मुक्त अवस्था को क्या कहते हैं?"
+        },
+        "answer": {
+          "en": "mukti",
+          "or": "ମୁକ୍ତି",
+          "hi": "मुक्ति"
+        },
+        "accepted": [
+          "mukti",
+          "ମୁକ୍ତି",
+          "मुक्ति",
+          "liberation"
+        ]
+      },
+      {
+        "prompt": {
+          "en": "Which practice means remembrance?",
+          "or": "ସ୍ମରଣ ଅଭ୍ୟାସର ସଂସ୍କୃତ ନାମ କ’ଣ?",
+          "hi": "स्मरण के अभ्यास का संस्कृत नाम क्या है?"
+        },
+        "answer": {
+          "en": "smarana",
+          "or": "ସ୍ମରଣ",
+          "hi": "स्मरण"
+        },
+        "accepted": [
+          "smarana",
+          "ସ୍ମରଣ",
+          "स्मरण",
+          "smaraṇa",
+          "smaranam",
+          "remembrance",
+          "ସ୍ମରଣମ୍",
+          "स्मरणम्"
+        ]
+      }
+    ],
+    "directed": [
+      {
+        "prompt": {
+          "en": "Compare reading only for information with learning for transformation.",
+          "or": "କେବଳ ସୂଚନା ପାଇଁ ପଢ଼ିବା ଓ ଜୀବନ ପରିବର୍ତ୍ତନ ପାଇଁ ଶିଖିବାର ତୁଳନା କରନ୍ତୁ।",
+          "hi": "केवल जानकारी के लिए पढ़ने और जीवन-परिवर्तन के लिए सीखने की तुलना करें।"
+        },
+        "answer": {
+          "en": "Information tells us what a principle says; transformation tests it through a consistent action and review.",
+          "or": "ସୂଚନା ନୀତି ବିଷୟରେ କହେ; ପରିବର୍ତ୍ତନ ନିୟମିତ ଅଭ୍ୟାସ ଓ ସମୀକ୍ଷା ମାଧ୍ୟମରେ ତାହାକୁ ପରୀକ୍ଷା କରେ।",
+          "hi": "जानकारी सिद्धान्त बताती है; परिवर्तन नियमित अभ्यास और समीक्षा से उसे परखता है।"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Put in sequence: review, hear, try one action, reflect.",
+          "or": "କ୍ରମ ସଜାନ୍ତୁ: ସମୀକ୍ଷା, ଶ୍ରବଣ, ଗୋଟିଏ କାର୍ଯ୍ୟ ପରୀକ୍ଷା, ଚିନ୍ତନ।",
+          "hi": "क्रम लगाएँ: समीक्षा, श्रवण, एक कार्य का प्रयोग, चिंतन।"
+        },
+        "answer": {
+          "en": "Hear, reflect, try one action, review what changed.",
+          "or": "ଶୁଣନ୍ତୁ, ଚିନ୍ତନ କରନ୍ତୁ, ଗୋଟିଏ କାର୍ଯ୍ୟ ପରୀକ୍ଷା କରନ୍ତୁ, କ’ଣ ବଦଳିଲା ସମୀକ୍ଷା କରନ୍ତୁ।",
+          "hi": "सुनें, चिंतन करें, एक कार्य आजमाएँ और बदलाव की समीक्षा करें।"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Explain why devotion and necessary household duties can coexist.",
+          "or": "ଭକ୍ତି ଓ ଆବଶ୍ୟକ ଘରୋଇ କର୍ତ୍ତବ୍ୟ ଏକାସହ କାହିଁକି ଚାଲିପାରେ ବୁଝାନ୍ତୁ।",
+          "hi": "समझाएँ कि भक्ति और आवश्यक पारिवारिक कर्तव्य साथ कैसे चल सकते हैं।"
+        },
+        "answer": {
+          "en": "One can perform practical tasks with a devotional intention and make a comfortable time for hearing, without neglecting care or rest.",
+          "or": "ଆବଶ୍ୟକ କାର୍ଯ୍ୟ ଭକ୍ତିଭାବରେ କରି ସୁବିଧାଜନକ ସମୟରେ ଶ୍ରବଣ କରାଯାଇପାରେ; ଯତ୍ନ ବା ବିଶ୍ରାମ ଅବହେଳା କରିବା ନୁହେଁ।",
+          "hi": "आवश्यक कार्य भक्तिभाव से करें और सुविधाजनक समय में श्रवण करें; देखभाल या विश्राम की उपेक्षा न करें।"
+        }
+      }
+    ],
+    "activities": [
+      {
+        "prompt": {
+          "en": "Draw a five-subject concept map; explain each in your own words to a satsang friend.",
+          "or": "ପାଞ୍ଚ ବିଷୟର ମାନଚିତ୍ର ଅଙ୍କନ କରନ୍ତୁ; ନିଜ ଭାଷାରେ ସତ୍ସଙ୍ଗ ବନ୍ଧୁଙ୍କୁ ବୁଝାନ୍ତୁ।",
+          "hi": "पाँच विषयों का अवधारणा-मानचित्र बनाएँ; सत्संग के मित्र को अपनी भाषा में समझाएँ।"
+        },
+        "answer": {
+          "en": "Check that each concept is distinct and that karma is linked to choice and consequence, not blame.",
+          "or": "ପ୍ରତ୍ୟେକ ବିଷୟ ପୃଥକ୍ କି ଦେଖନ୍ତୁ; କର୍ମକୁ ଦୋଷାରୋପ ନୁହେଁ, ପସନ୍ଦ ଓ ଫଳ ସହ ଯୋଡ଼ନ୍ତୁ।",
+          "hi": "जाँचें कि हर विषय अलग है; कर्म को दोषारोपण नहीं, चुनाव और परिणाम से जोड़ें।"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Try a comfortable five-minute listening period before a usual activity for three days.",
+          "or": "ତିନି ଦିନ ଏକ ନିୟମିତ କାର୍ଯ୍ୟ ପୂର୍ବରୁ ସୁବିଧାଜନକ ପାଞ୍ଚ ମିନିଟ୍ ଶ୍ରବଣ କରନ୍ତୁ।",
+          "hi": "तीन दिन किसी नियमित कार्य से पहले सुविधाजनक पाँच मिनट का श्रवण करें।"
+        },
+        "answer": {
+          "en": "Record what helps attention return and choose an easy rhythm to continue; shorten or skip when needed.",
+          "or": "ଧ୍ୟାନ ଫେରାଇବାରେ କ’ଣ ସାହାଯ୍ୟ କଲା ଲେଖନ୍ତୁ; ସହଜ ଅଭ୍ୟାସ ବାଛନ୍ତୁ, ଆବଶ୍ୟକ ହେଲେ କମାନ୍ତୁ ବା ବିରତି ନିଅନ୍ତୁ।",
+          "hi": "लिखें कि ध्यान लौटाने में क्या मदद मिली; सहज लय चुनें, जरूरत पर समय घटाएँ या विराम लें।"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Choose one small act of service with consent, and discuss what you learned.",
+          "or": "ସମ୍ମତି ସହ ଗୋଟିଏ ଛୋଟ ସେବା ବାଛନ୍ତୁ ଓ କ’ଣ ଶିଖିଲେ ଆଲୋଚନା କରନ୍ତୁ।",
+          "hi": "सहमति से एक छोटा सेवा-कार्य चुनें और सीख पर चर्चा करें।"
+        },
+        "answer": {
+          "en": "A useful act fits the recipient’s need and your capacity; notice intention rather than praise.",
+          "or": "ଉପଯୋଗୀ ସେବା ଗ୍ରହୀତାଙ୍କ ଆବଶ୍ୟକତା ଓ ନିଜ ସାମର୍ଥ୍ୟ ସହ ମେଳ ଖାଏ; ପ୍ରଶଂସା ଅପେକ୍ଷା ଉଦ୍ଦେଶ୍ୟ ଦେଖନ୍ତୁ।",
+          "hi": "उपयोगी सेवा प्राप्तकर्ता की जरूरत और आपकी क्षमता के अनुरूप हो; प्रशंसा के बजाय भाव पर ध्यान दें।"
+        }
+      }
+    ],
+    "applications": [
+      {
+        "en": "Read one passage with context before sharing its meaning.",
+        "or": "ଅର୍ଥ ବାଣ୍ଟିବା ପୂର୍ବରୁ ପ୍ରସଙ୍ଗ ସହ ଗୋଟିଏ ଅଂଶ ପଢ଼ନ୍ତୁ।",
+        "hi": "अर्थ साझा करने से पहले एक अंश संदर्भ सहित पढ़ें।"
+      },
+      {
+        "en": "Ask a trusted teacher a genuine question rather than assuming you know the answer.",
+        "or": "ଉତ୍ତର ଜାଣିଛନ୍ତି ବୋଲି ଧରିନେବା ପରିବର୍ତ୍ତେ ବିଶ୍ୱସନୀୟ ଗୁରୁଙ୍କୁ ସତ୍ୟନିଷ୍ଠ ପ୍ରଶ୍ନ କରନ୍ତୁ।",
+        "hi": "उत्तर जानते हैं ऐसा मानने के बजाय विश्वसनीय शिक्षक से सच्चा प्रश्न पूछें।"
+      },
+      {
+        "en": "Pause before a difficult duty and choose a considerate intention.",
+        "or": "କଠିନ କର୍ତ୍ତବ୍ୟ ପୂର୍ବରୁ ଟିକେ ରହି ସଦ୍ଭାବପୂର୍ଣ୍ଣ ଉଦ୍ଦେଶ୍ୟ ବାଛନ୍ତୁ।",
+        "hi": "कठिन कर्तव्य से पहले रुककर विचारशील भाव चुनें।"
+      },
+      {
+        "en": "Use age and experience for service, not superiority.",
+        "or": "ବୟସ ଓ ଅନୁଭବକୁ ପ୍ରାଧାନ୍ୟ ନୁହେଁ, ସେବା ପାଇଁ ବ୍ୟବହାର କରନ୍ତୁ।",
+        "hi": "आयु और अनुभव का उपयोग श्रेष्ठता नहीं, सेवा के लिए करें।"
+      },
+      {
+        "en": "Make remembrance part of ordinary life, while protecting health, rest and relationships.",
+        "or": "ସ୍ୱାସ୍ଥ୍ୟ, ବିଶ୍ରାମ ଓ ସମ୍ପର୍କର ଯତ୍ନ ସହ ସାଧାରଣ ଜୀବନରେ ସ୍ମରଣ ଯୋଡ଼ନ୍ତୁ।",
+        "hi": "स्वास्थ्य, विश्राम और संबंधों का ध्यान रखते हुए सामान्य जीवन में स्मरण जोड़ें।"
+      },
+      {
+        "en": "End the week with one lesson learned and one small experiment for the next week.",
+        "or": "ସପ୍ତାହ ଶେଷରେ ଗୋଟିଏ ଶିକ୍ଷା ଓ ପରବର୍ତ୍ତୀ ସପ୍ତାହ ପାଇଁ ଗୋଟିଏ ଛୋଟ ପରୀକ୍ଷା ଲେଖନ୍ତୁ।",
+        "hi": "सप्ताह के अंत में एक सीख और अगले सप्ताह का एक छोटा प्रयोग लिखें।"
+      }
+    ],
+    "cases": [
+      {
+        "title": {
+          "en": "The two interpretations",
+          "or": "ଦୁଇଟି ବ୍ୟାଖ୍ୟା",
+          "hi": "दो व्याख्याएँ"
+        },
+        "scenario": {
+          "en": "At 63, retired teacher Suresh in Cuttack forwards a dramatic quote as Gita wisdom without checking its context.",
+          "or": "କଟକର ୬୩ ବର୍ଷୀୟ ଅବସରପ୍ରାପ୍ତ ଶିକ୍ଷକ ସୁରେଶ ପ୍ରସଙ୍ଗ ଯାଞ୍ଚ ନ କରି ଏକ ଆକର୍ଷଣୀୟ ଉକ୍ତିକୁ ଗୀତା ଜ୍ଞାନ ଭାବେ ପଠାନ୍ତି।",
+          "hi": "कटक के ६३ वर्षीय सेवानिवृत्त शिक्षक सुरेश संदर्भ जाँचे बिना एक प्रभावशाली कथन को गीता-ज्ञान बताकर भेजते हैं।"
+        },
+        "prompt": {
+          "en": "Forward immediately or check the source and share a qualified explanation? Why?",
+          "or": "ତୁରନ୍ତ ପଠାଇବେ କି ଉତ୍ସ ଯାଞ୍ଚ କରି ସ୍ପଷ୍ଟ ବ୍ୟାଖ୍ୟା ବାଣ୍ଟିବେ? କାହିଁକି?",
+          "hi": "तुरंत भेजें या स्रोत जाँचकर स्पष्ट व्याख्या साझा करें? क्यों?"
+        },
+        "answer": {
+          "en": "Check the original passage, acknowledge uncertainty, and correct previous messages if needed; faithful hearing precedes sharing.",
+          "or": "ମୂଳ ଅଂଶ ଯାଞ୍ଚ କରନ୍ତୁ, ଅନିଶ୍ଚିତତା ସ୍ୱୀକାର କରନ୍ତୁ ଓ ଦରକାରେ ପୂର୍ବ ସନ୍ଦେଶ ସୁଧାରନ୍ତୁ; ବାଣ୍ଟିବା ପୂର୍ବରୁ ନିଷ୍ଠାପୂର୍ଣ୍ଣ ଶ୍ରବଣ।",
+          "hi": "मूल अंश जाँचें, अनिश्चितता स्वीकारें और आवश्यक हो तो पहले संदेश सुधारें; साझा करने से पहले निष्ठापूर्वक श्रवण करें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Service without a title",
+          "or": "ପଦବୀ ବିନା ସେବା",
+          "hi": "पद के बिना सेवा"
+        },
+        "scenario": {
+          "en": "Meera, 60, in Puri retires from a temple committee and feels that her usefulness has ended.",
+          "or": "ପୁରୀର ୬୦ ବର୍ଷୀୟ ମୀରା ମନ୍ଦିର କମିଟିରୁ ଅବସର ନେଇ ଭାବନ୍ତି ଯେ ତାଙ୍କ ଉପଯୋଗିତା ଶେଷ।",
+          "hi": "पुरी की ६० वर्षीय मीरा मंदिर समिति से सेवानिवृत्त होकर समझती हैं कि उनकी उपयोगिता समाप्त हो गई।"
+        },
+        "prompt": {
+          "en": "Seek another title or explore a manageable form of service?",
+          "or": "ଅନ୍ୟ ପଦବୀ ଖୋଜିବେ କି ସହଜରେ କରିପାରିବା ସେବା ଖୋଜିବେ?",
+          "hi": "दूसरा पद खोजें या क्षमता के अनुरूप सेवा का रूप खोजें?"
+        },
+        "answer": {
+          "en": "Offer mentoring or a listening circle if welcomed. Roles change; the impulse to serve can continue without the old position.",
+          "or": "ସ୍ୱାଗତ କରାଗଲେ ମାର୍ଗଦର୍ଶନ ବା ଶ୍ରବଣ ମଣ୍ଡଳୀରେ ସହଯୋଗ କରନ୍ତୁ। ଭୂମିକା ବଦଳେ, ପୁରୁଣା ପଦ ବିନା ସେବା ଚାଲିପାରେ।",
+          "hi": "स्वागत हो तो मार्गदर्शन या श्रवण-मंडली में सहयोग दें। भूमिकाएँ बदलती हैं, सेवा पुराने पद के बिना जारी रह सकती है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Care and remembrance",
+          "or": "ଯତ୍ନ ଓ ସ୍ମରଣ",
+          "hi": "देखभाल और स्मरण"
+        },
+        "scenario": {
+          "en": "At 68, Bhubaneswar resident Gopal cares for a spouse and cannot attend every long satsang.",
+          "or": "ଭୁବନେଶ୍ୱରର ୬୮ ବର୍ଷୀୟ ଗୋପାଳ ଜୀବନସାଥୀଙ୍କ ଯତ୍ନ ନିଅନ୍ତି ଓ ପ୍ରତ୍ୟେକ ଦୀର୍ଘ ସତ୍ସଙ୍ଗରେ ଯୋଗ ଦେଇପାରନ୍ତି ନାହିଁ।",
+          "hi": "भुवनेश्वर के ६८ वर्षीय गोपाल जीवनसाथी की देखभाल करते हैं और हर लंबे सत्संग में नहीं जा पाते।"
+        },
+        "prompt": {
+          "en": "Neglect care to attend, or adapt the listening routine?",
+          "or": "ସତ୍ସଙ୍ଗ ପାଇଁ ଯତ୍ନ ଅବହେଳା କରିବେ କି ଶ୍ରବଣ ସମୟକୁ ଅନୁକୂଳ କରିବେ?",
+          "hi": "सत्संग के लिए देखभाल छोड़ें या श्रवण की दिनचर्या अनुकूल करें?"
+        },
+        "answer": {
+          "en": "Choose short listening when care and rest permit; bring devotional intention into caregiving. BG 8.7 connects remembrance with duty.",
+          "or": "ଯତ୍ନ ଓ ବିଶ୍ରାମରେ ସୁବିଧା ହେଲେ ଅଳ୍ପ ସମୟ ଶୁଣନ୍ତୁ; ଯତ୍ନରେ ଭକ୍ତିଭାବ ଯୋଡ଼ନ୍ତୁ। ଗୀତା ୮.୭ ସ୍ମରଣକୁ କର୍ତ୍ତବ୍ୟ ସହ ଯୋଡ଼େ।",
+          "hi": "देखभाल और विश्राम के अनुकूल थोड़ा सुनें; देखभाल में भक्ति-भाव जोड़ें। गीता ८.७ स्मरण को कर्तव्य से जोड़ती है।"
+        }
+      },
+      {
+        "title": {
+          "en": "A difficult conversation",
+          "or": "ଏକ କଠିନ ଆଲୋଚନା",
+          "hi": "एक कठिन बातचीत"
+        },
+        "scenario": {
+          "en": "Sumitra, 56, in Berhampur disagrees with an adult child about a household decision.",
+          "or": "ବ୍ରହ୍ମପୁରର ୫୬ ବର୍ଷୀୟ ସୁମିତ୍ରାଙ୍କର ଏକ ଘରୋଇ ନିଷ୍ପତ୍ତିକୁ ନେଇ ବୟସ୍କ ସନ୍ତାନଙ୍କ ସହ ମତଭେଦ।",
+          "hi": "ब्रह्मपुर की ५६ वर्षीय सुमित्रा का घरेलू निर्णय पर वयस्क संतान से मतभेद है।"
+        },
+        "prompt": {
+          "en": "Demand agreement in the name of faith or listen and negotiate respectfully?",
+          "or": "ଧର୍ମ ନାମରେ ସମ୍ମତି ଦାବି କରିବେ କି ଶୁଣି ସମ୍ମାନରେ ଆଲୋଚନା କରିବେ?",
+          "hi": "आस्था के नाम पर सहमति माँगें या सुनकर सम्मान से समाधान खोजें?"
+        },
+        "answer": {
+          "en": "Distinguish spiritual principles from personal preferences; invite the other perspective and set fair boundaries. A receptive learner can model humility.",
+          "or": "ଆଧ୍ୟାତ୍ମିକ ନୀତି ଓ ବ୍ୟକ୍ତିଗତ ପସନ୍ଦ ପୃଥକ୍ କରନ୍ତୁ; ଅନ୍ୟ ଦୃଷ୍ଟିକୋଣ ଶୁଣନ୍ତୁ ଓ ନ୍ୟାୟସଙ୍ଗତ ସୀମା ରଖନ୍ତୁ। ଗ୍ରହଣଶୀଳ ଶିକ୍ଷାର୍ଥୀ ନମ୍ରତା ଦେଖାଇପାରନ୍ତି।",
+          "hi": "आध्यात्मिक सिद्धान्त और निजी पसंद अलग करें; दूसरा दृष्टिकोण सुनें और उचित सीमाएँ रखें। ग्रहणशील विद्यार्थी विनम्रता दिखा सकता है।"
+        }
+      },
+      {
+        "title": {
+          "en": "A sustainable listening circle",
+          "or": "ସ୍ଥାୟୀ ଶ୍ରବଣ ମଣ୍ଡଳୀ",
+          "hi": "सतत श्रवण-मंडली"
+        },
+        "scenario": {
+          "en": "Anil, 72, in Kolkata organizes a devotional reading group. Some participants find long sessions exhausting.",
+          "or": "କୋଲକାତାର ୭୨ ବର୍ଷୀୟ ଅନିଲ ଭକ୍ତିମୟ ପାଠ ମଣ୍ଡଳୀ ଆୟୋଜନ କରନ୍ତି। କେତେକ ସଦସ୍ୟ ଦୀର୍ଘ ଅଧିବେଶନରେ କ୍ଳାନ୍ତ ହୁଅନ୍ତି।",
+          "hi": "कोलकाता के ७२ वर्षीय अनिल भक्ति-पाठ मंडली चलाते हैं। कुछ सदस्य लंबे सत्रों से थक जाते हैं।"
+        },
+        "prompt": {
+          "en": "Insist on the same schedule or experiment with shorter sessions and breaks?",
+          "or": "ସମାନ ସମୟସୂଚୀ ପାଇଁ ଜିଦ୍ କରିବେ କି ଛୋଟ ଅଧିବେଶନ ଓ ବିରତିର ପରୀକ୍ଷା କରିବେ?",
+          "hi": "वही समय-सारणी थोपें या छोटे सत्र और विराम आजमाएँ?"
+        },
+        "answer": {
+          "en": "Ask participants what works, try shorter segments, allow rest, and review after a week. Regular accessible practice matters more than rigidity.",
+          "or": "ସଦସ୍ୟଙ୍କୁ ଉପଯୁକ୍ତ ବ୍ୟବସ୍ଥା ପଚାରନ୍ତୁ, ଛୋଟ ଅଂଶ ଓ ବିଶ୍ରାମ ରଖନ୍ତୁ, ସପ୍ତାହ ପରେ ସମୀକ୍ଷା କରନ୍ତୁ। କଠୋର ନିୟମ ଅପେକ୍ଷା ସୁଲଭ ନିୟମିତ ଅଭ୍ୟାସ ମୂଲ୍ୟବାନ।",
+          "hi": "सदस्यों से पूछें क्या अनुकूल है, छोटे अंश और विश्राम आजमाएँ, एक सप्ताह बाद समीक्षा करें। कठोरता से अधिक सुलभ नियमित अभ्यास महत्वपूर्ण है।"
         }
       }
     ]

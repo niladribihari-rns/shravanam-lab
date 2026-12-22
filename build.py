@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build static language-specific pages and OG cards. Optional --all generates 648 themed variants."""
+"""Build static language-specific pages and OG cards. Optional --all generates all lesson/language/theme variants."""
 import argparse, json, html, pathlib, shutil, subprocess, math
 from functools import lru_cache
 from PIL import Image, ImageDraw, ImageFont, features
@@ -44,9 +44,9 @@ def card(l,k,p,out):
         petal=petal.rotate(angle,resample=Image.Resampling.BICUBIC);im.paste(petal,(cx-85,cy-85),petal)
     d=ImageDraw.Draw(im);d.ellipse((995,258,1029,292),fill=a)
     d.text((85,72),BRAND[k],font=font(k,37),fill=a)
-    d.text((85,135),'KathaSindhu · Mission PIE 108',font=font('en',24,False),fill='#524650')
+    d.text((85,135),('Śrīla Prabhupāda Nectar' if l.get('collection')=='prabhupada-nectar' else 'KathaSindhu')+' · Mission PIE 108',font=font('en',24,False),fill='#524650')
     d.line((85,182,856,182),fill=border,width=3)
-    d.text((85,205),SCRIPT[k],font=font(k,28),fill=a)
+    d.text((85,205),({'en':'19 Feb 1966 · New York','or':'୧୯ ଫେବୃଆରୀ ୧୯୬୬, ନ୍ୟୁୟର୍କ','hi':'१९ फ़रवरी १९६६, न्यूयॉर्क'}[k] if l.get('collection')=='prabhupada-nectar' else SCRIPT[k]),font=font(k,28),fill=a)
     for sz in range(60,26,-2):
         f=font(k,sz);lines=[];line=''
         for word in l['title'][k].split():
@@ -80,7 +80,7 @@ def main():
                 suffix='' if p['id']==41 else f"-theme-{p['id']}"
                 stem=l['slug']+'-'+localized+suffix+'.html';im='og-'+l['id']+'-'+localized+suffix+'.png'
                 card(l,k,p,out/im);(out/stem).write_text(document(l['title'][k]+' · '+BRAND[k],l['subtitle'][k],BASE+stem,BASE+im,k,l['id'],p['id']),encoding='utf-8')
-    (out/'index.html').write_text(document('Shravanam Lab · KathaSindhu','Bhagavad Gita 1.1 · Listen, reflect, practise and apply in English, Odia and Hindi.',BASE,BASE+'og-ks-3240-english.png'),encoding='utf-8')
+    (out/'index.html').write_text(document('Shravanam Lab · Listening Library','Spiritual hearing · Listen, reflect, practise and apply in English, Odia and Hindi.',BASE,BASE+'og-ks-3240-english.png'),encoding='utf-8')
     (out/'theme-manifest.json').write_text(json.dumps({'all':arg.all}))
     (out/'.nojekyll').touch()
     print('Generated', len(lessons)*3*(108 if arg.all else 1),'lesson pages and cards')
